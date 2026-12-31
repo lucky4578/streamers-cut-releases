@@ -1,0 +1,14 @@
+*.exe
+*.env
+.env
+.env.*
+*.key
+*.pem
+*.json
+*.js
+*.ts
+*.py
+*.sql
+*.log
+node_modules/
+dist/
