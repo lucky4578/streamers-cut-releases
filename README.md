@@ -1,4 +1,4 @@
-<p align="center"><img src="assets/banner.svg" alt="Streamer's Cut — Local AI Stream Clipping &amp; Hinglish Captions for Creators" width="100%"></p>
+<p align="center"><img src="assets/banner.png" alt="Streamer's Cut — Local AI Stream Clipping &amp; Hinglish Captions for Creators" width="100%"></p>
 
 <p align="center">
 <a href="https://github.com/lucky4578/streamers-cut-releases/releases/latest"><img alt="Latest Release v2.1.0" src="https://img.shields.io/badge/Latest_Release-v2.1.0-5A27C6"></a>
